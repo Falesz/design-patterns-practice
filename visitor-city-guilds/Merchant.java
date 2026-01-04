@@ -1,5 +1,6 @@
 public class Merchant {
     private int gold;
+    private int courtRenown;
     private int bodyguardCount;
 
     public Merchant() {
@@ -7,6 +8,7 @@ public class Merchant {
         this.bodyguardCount = 2;
     }
 
-    public getGold() { return this.gold; }
-    public getBodyguardCount() { return this.bodyguardCount; }
+    public int getGold() { return this.gold; }
+    public int getCourtRenown() { return this.courtRenown; }
+    public int getBodyguardCount() { return this.bodyguardCount; }
 }
