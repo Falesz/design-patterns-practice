@@ -1,7 +1,7 @@
 public class FightersBrotherhood implements Guild {
     @Override
     public void conductPolitics() {
-        System.out.println("We shall protect the city from bandits and monsters!");
+        System.out.println("Fighters' Brotherhood: We shall protect the city from bandits and monsters!");
     }
 
     @Override
