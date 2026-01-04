@@ -22,6 +22,18 @@ public class Merchant {
     public void gainRenown(int renown) { this.courtRenown += renown; }
     public void extendBodyguardRetinue(int headcount) { this.bodyguardCount += headcount; }
 
+    @Override
+    public String toString() {
+        StringBuilder strRep = new StringBuilder();
+        strRep.append("Merchant with gold: ")
+              .append(this.gold)
+              .append(", court renown: ")
+              .append(this.courtRenown)
+              .append(", bodyguard count: ")
+              .append(this.bodyguardCount);
+        return strRep.toString();
+    }
+
     public int getGold() { return this.gold; }
     public int getCourtRenown() { return this.courtRenown; }
     public int getBodyguardCount() { return this.bodyguardCount; }
