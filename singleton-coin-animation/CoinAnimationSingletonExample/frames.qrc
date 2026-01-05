@@ -1,0 +1,23 @@
+<RCC>
+    <qresource prefix="/">
+        <file>frames/collection.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>frames/coin_front.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>frames/coin_back.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>frames/coin_tilt_left.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>frames/coin_tilt_left_left.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>frames/coin_tilt_right.png</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>frames/coin_tilt_right_right.png</file>
+    </qresource>
+</RCC>
